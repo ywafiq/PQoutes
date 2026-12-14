@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Cairo", "Readex Pro", system-ui, sans-serif;
+    background-color: #f6f4ef;
+    color: #18181b;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #f6f4ef;
+  }
+}
+
+.font-amiri {
+  font-family: "Amiri", serif;
+}
+
+.font-cairo {
+  font-family: "Cairo", sans-serif;
+}
+
+.font-readex {
+  font-family: "Readex Pro", sans-serif;
+}
+
+.font-handwriting {
+  font-family: "Playpen Sans Arabic", cursive, sans-serif;
+}
+
+.font-naskh {
+  font-family: "Noto Naskh Arabic", serif;
+}
+
+/* Custom subtle range input for poster scale */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: #e4e1d8;
+  outline: none;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #18181b;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].studio-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #18181b;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}

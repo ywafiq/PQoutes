@@ -1,0 +1,6 @@
+{
+  "name": "استوديو الملصق العربي البسيط | Arabic Minimalist Poster Studio",
+  "description": "منصة تصميم ملصقات فنية عربية بسيطة بالذكاء الاصطناعي وتصدير فائق الدقة بصيغتي SVG وPNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
